@@ -1,4 +1,4 @@
-**Journalism Web v1.0.14**
+**Journalism Web v1.0.15**
 
 ***
 

@@ -1,4 +1,4 @@
-**Journalism Web v1.0.14**
+**Journalism Web v1.0.15**
 
 ***
 
@@ -59,7 +59,7 @@ Browser utilities for journalism projects.
 
 > **downloadCSV**(`data`, `filename`): `void`
 
-Defined in: [downloadCsv.ts:28](https://github.com/nshiab/journalism-web/blob/v1.0.14/src/web/downloadCsv.ts#L28)
+Defined in: [downloadCsv.ts:28](https://github.com/nshiab/journalism-web/blob/v1.0.15/src/web/downloadCsv.ts#L28)
 
 Triggers a download of the provided data as a CSV (Comma Separated Values) file directly in the user's browser. This function is designed for client-side use, allowing web applications to generate and offer data exports without requiring server-side processing.
 
@@ -108,7 +108,7 @@ console.log("CSV download initiated.");
 
 > **zipToUrls**(`url`): `Promise`\<`string`[]\>
 
-Defined in: [zipToUrls.ts:24](https://github.com/nshiab/journalism-web/blob/v1.0.14/src/web/zipToUrls.ts#L24)
+Defined in: [zipToUrls.ts:24](https://github.com/nshiab/journalism-web/blob/v1.0.15/src/web/zipToUrls.ts#L24)
 
 Fetches a ZIP archive from a given URL, extracts all its contained files, and returns an array of object URLs for each extracted file.
 

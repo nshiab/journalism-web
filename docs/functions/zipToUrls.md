@@ -1,4 +1,4 @@
-[**Journalism Web v1.0.14**](../index.md)
+[**Journalism Web v1.0.15**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **zipToUrls**(`url`): `Promise`\<`string`[]\>
 
-Defined in: [zipToUrls.ts:24](https://github.com/nshiab/journalism-web/blob/v1.0.14/src/web/zipToUrls.ts#L24)
+Defined in: [zipToUrls.ts:24](https://github.com/nshiab/journalism-web/blob/v1.0.15/src/web/zipToUrls.ts#L24)
 
 Fetches a ZIP archive from a given URL, extracts all its contained files, and returns an array of object URLs for each extracted file.
 
