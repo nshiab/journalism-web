@@ -1,8 +1,8 @@
-[**Journalism Web v1.0.15**](index.md)
+[**Journalism Web v1.0.16**](index.md)
 
 ***
 
-# Journalism Web v1.0.15
+# Journalism Web v1.0.16
 
 Browser utilities for journalism projects.
 
